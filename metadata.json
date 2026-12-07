@@ -1,6 +1,0 @@
-{
-  "name": "NASA Worldview Climate Forecast",
-  "description": "An interactive, lightweight version of NASA Worldview focused on climate forecasts, 2D/3D globes, prediction scenario simulations (SSP1/2/5), and an integrated AI science assistant.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}

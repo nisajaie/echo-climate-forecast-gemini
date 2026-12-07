@@ -1,5 +1,6 @@
 {
-  "name": "react-example",
+  "name": "ECHO Climate Forecast Visualizer",
+  "description": "An interactive, lightweight version of various Earth Science data visualizers (NASA, ESA, JAXA, NOAA, etc.) that focus on climate forecasts, 2D/3D globes, prediction scenario simulations (SSP1/2/5), and an integrated AI science assistant.",
   "private": true,
   "version": "0.0.0",
   "type": "module",
